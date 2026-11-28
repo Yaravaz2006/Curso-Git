@@ -1,4 +1,4 @@
 a =10
 b = 10
-soma = a + b
+resultado = a + b
 print(soma)
